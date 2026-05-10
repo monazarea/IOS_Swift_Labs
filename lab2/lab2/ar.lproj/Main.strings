@@ -1,0 +1,119 @@
+/* Class = "UILabel"; text = "Label"; ObjectID = "3uU-3o-oPM"; */
+"3uU-3o-oPM.text" = "عنوان";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "5Ud-UT-6Qh"; */
+"5Ud-UT-6Qh.normalTitle" = "زر";
+
+/* Class = "UITextView"; text = "Magic is believing in yourself. If you can make that happen, you can make anything happen."; ObjectID = "5uV-5x-tpr"; */
+"5uV-5x-tpr.text" = "السحر هو الإيمان بنفسك. إذا استطعت تحقيق ذلك، يمكنك تحقيق أي شيء.";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "9HV-tC-1Fr"; */
+"9HV-tC-1Fr.text" = "عنوان";
+
+/* Class = "UIButton"; configuration.title = "Next"; ObjectID = "9p6-fz-WM0"; */
+"9p6-fz-WM0.configuration.title" = "التالي";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "9p6-fz-WM0"; */
+"9p6-fz-WM0.normalTitle" = "التالي";
+
+/* Class = "UIButton"; configuration.title = "Next"; ObjectID = "Ahi-Fa-JMj"; */
+"Ahi-Fa-JMj.configuration.title" = "التالي";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "Ahi-Fa-JMj"; */
+"Ahi-Fa-JMj.normalTitle" = "التالي";
+
+/* Class = "UIButton"; configuration.title = "api"; ObjectID = "Avc-UA-bbm"; */
+"Avc-UA-bbm.configuration.title" = "API";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "Avc-UA-bbm"; */
+"Avc-UA-bbm.normalTitle" = "API";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "Axo-KS-Ii3"; */
+"Axo-KS-Ii3.normalTitle" = "زر";
+
+/* Class = "UILabel"; text = "Release Year"; ObjectID = "BGx-kF-2aW"; */
+"BGx-kF-2aW.text" = "سنة الإصدار";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "DvV-8n-YIF"; */
+"DvV-8n-YIF.normalTitle" = "زر";
+
+/* Class = "UILabel"; text = "Image"; ObjectID = "ErG-qY-rb9"; */
+"ErG-qY-rb9.text" = "صورة";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "HBg-Mc-AaZ"; */
+"HBg-Mc-AaZ.normalTitle" = "زر";
+
+/* Class = "UIButton"; configuration.title = "offline"; ObjectID = "HWu-vj-h2c"; */
+"HWu-vj-h2c.configuration.title" = "غير متصل";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "HWu-vj-h2c"; */
+"HWu-vj-h2c.normalTitle" = "غير متصل";
+
+/* Class = "UIButton"; configuration.title = "Employee"; ObjectID = "IfP-tY-39Q"; */
+"IfP-tY-39Q.configuration.title" = "موظف";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "IfP-tY-39Q"; */
+"IfP-tY-39Q.normalTitle" = "موظف";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "Iww-Rz-SbG"; */
+"Iww-Rz-SbG.text" = "عنوان";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "Nlk-3S-Vge"; */
+"Nlk-3S-Vge.text" = "عنوان";
+
+/* Class = "UITextView"; text = "Adventure is out there!"; ObjectID = "PCU-ZA-MkL"; */
+"PCU-ZA-MkL.text" = "المغامرة بانتظارك!";
+
+/* Class = "UIButton"; configuration.title = "Start"; ObjectID = "YMD-mU-DM6"; */
+"YMD-mU-DM6.configuration.title" = "ابدأ";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "YMD-mU-DM6"; */
+"YMD-mU-DM6.normalTitle" = "ابدأ";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "Yuc-Cc-mMZ"; */
+"Yuc-Cc-mMZ.text" = "عنوان";
+
+/* Class = "UILabel"; text = "Rating"; ObjectID = "cdA-Oi-a2T"; */
+"cdA-Oi-a2T.text" = "التقييم";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "fFv-2Q-6eX"; */
+"fFv-2Q-6eX.normalTitle" = "زر";
+
+/* Class = "UIBarButtonItem"; title = "Item"; ObjectID = "fXF-TN-atR"; */
+"fXF-TN-atR.title" = "عنصر";
+
+/* Class = "UIButton"; configuration.title = "Done"; ObjectID = "h6G-ZU-kjG"; */
+"h6G-ZU-kjG.configuration.title" = "تم";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "h6G-ZU-kjG"; */
+"h6G-ZU-kjG.normalTitle" = "تم";
+
+/* Class = "UIButton"; configuration.title = "gallary"; ObjectID = "hmC-b1-gSZ"; */
+"hmC-b1-gSZ.configuration.title" = "المعرض";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "hmC-b1-gSZ"; */
+"hmC-b1-gSZ.normalTitle" = "المعرض";
+
+/* Class = "UILabel"; text = "genre"; ObjectID = "md8-qp-rvd"; */
+"md8-qp-rvd.text" = "النوع";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "pdQ-4k-xZo"; */
+"pdQ-4k-xZo.text" = "عنوان";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "r9e-e2-sZW"; */
+"r9e-e2-sZW.text" = "عنوان";
+
+/* Class = "UILabel"; text = "Title"; ObjectID = "s4v-GS-pXc"; */
+"s4v-GS-pXc.text" = "";
+
+/* Class = "UIButton"; configuration.title = "Manager"; ObjectID = "vB1-oA-k15"; */
+"vB1-oA-k15.configuration.title" = "مدير";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "vB1-oA-k15"; */
+"vB1-oA-k15.normalTitle" = "مدير";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "vIU-u7-nAf"; */
+"vIU-u7-nAf.text" = "عنوان";
+
+/* Class = "UILabel"; text = "Salary"; ObjectID = "yBj-mU-a7g"; */
+"yBj-mU-a7g.text" = "الراتب";

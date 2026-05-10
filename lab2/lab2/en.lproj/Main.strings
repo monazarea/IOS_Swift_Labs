@@ -1,0 +1,120 @@
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "3uU-3o-oPM"; */
+"3uU-3o-oPM.text" = "Label";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "5Ud-UT-6Qh"; */
+"5Ud-UT-6Qh.normalTitle" = "Button";
+
+/* Class = "UITextView"; text = "Magic is believing in yourself. If you can make that happen, you can make anything happen."; ObjectID = "5uV-5x-tpr"; */
+"5uV-5x-tpr.text" = "Magic is believing in yourself. If you can make that happen, you can make anything happen.";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "9HV-tC-1Fr"; */
+"9HV-tC-1Fr.text" = "Label";
+
+/* Class = "UIButton"; configuration.title = "Next"; ObjectID = "9p6-fz-WM0"; */
+"9p6-fz-WM0.configuration.title" = "Next";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "9p6-fz-WM0"; */
+"9p6-fz-WM0.normalTitle" = "Button";
+
+/* Class = "UIButton"; configuration.title = "Next"; ObjectID = "Ahi-Fa-JMj"; */
+"Ahi-Fa-JMj.configuration.title" = "Next";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "Ahi-Fa-JMj"; */
+"Ahi-Fa-JMj.normalTitle" = "Button";
+
+/* Class = "UIButton"; configuration.title = "api"; ObjectID = "Avc-UA-bbm"; */
+"Avc-UA-bbm.configuration.title" = "api";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "Avc-UA-bbm"; */
+"Avc-UA-bbm.normalTitle" = "Button";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "Axo-KS-Ii3"; */
+"Axo-KS-Ii3.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "Release Year"; ObjectID = "BGx-kF-2aW"; */
+"BGx-kF-2aW.text" = "Release Year";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "DvV-8n-YIF"; */
+"DvV-8n-YIF.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "Image"; ObjectID = "ErG-qY-rb9"; */
+"ErG-qY-rb9.text" = "Image";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "HBg-Mc-AaZ"; */
+"HBg-Mc-AaZ.normalTitle" = "Button";
+
+/* Class = "UIButton"; configuration.title = "offline"; ObjectID = "HWu-vj-h2c"; */
+"HWu-vj-h2c.configuration.title" = "offline";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "HWu-vj-h2c"; */
+"HWu-vj-h2c.normalTitle" = "Button";
+
+/* Class = "UIButton"; configuration.title = "Employee"; ObjectID = "IfP-tY-39Q"; */
+"IfP-tY-39Q.configuration.title" = "Employee";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "IfP-tY-39Q"; */
+"IfP-tY-39Q.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "Iww-Rz-SbG"; */
+"Iww-Rz-SbG.text" = "Label";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "Nlk-3S-Vge"; */
+"Nlk-3S-Vge.text" = "Label";
+
+/* Class = "UITextView"; text = "Adventure is out there!"; ObjectID = "PCU-ZA-MkL"; */
+"PCU-ZA-MkL.text" = "Adventure is out there!";
+
+/* Class = "UIButton"; configuration.title = "Start"; ObjectID = "YMD-mU-DM6"; */
+"YMD-mU-DM6.configuration.title" = "Start";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "YMD-mU-DM6"; */
+"YMD-mU-DM6.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "Yuc-Cc-mMZ"; */
+"Yuc-Cc-mMZ.text" = "Label";
+
+/* Class = "UILabel"; text = "Rating"; ObjectID = "cdA-Oi-a2T"; */
+"cdA-Oi-a2T.text" = "Rating";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "fFv-2Q-6eX"; */
+"fFv-2Q-6eX.normalTitle" = "Button";
+
+/* Class = "UIBarButtonItem"; title = "Item"; ObjectID = "fXF-TN-atR"; */
+"fXF-TN-atR.title" = "Item";
+
+/* Class = "UIButton"; configuration.title = "Done"; ObjectID = "h6G-ZU-kjG"; */
+"h6G-ZU-kjG.configuration.title" = "Done";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "h6G-ZU-kjG"; */
+"h6G-ZU-kjG.normalTitle" = "Button";
+
+/* Class = "UIButton"; configuration.title = "gallary"; ObjectID = "hmC-b1-gSZ"; */
+"hmC-b1-gSZ.configuration.title" = "gallary";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "hmC-b1-gSZ"; */
+"hmC-b1-gSZ.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "genre"; ObjectID = "md8-qp-rvd"; */
+"md8-qp-rvd.text" = "genre";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "pdQ-4k-xZo"; */
+"pdQ-4k-xZo.text" = "Label";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "r9e-e2-sZW"; */
+"r9e-e2-sZW.text" = "Label";
+
+/* Class = "UILabel"; text = "Title"; ObjectID = "s4v-GS-pXc"; */
+"s4v-GS-pXc.text" = "Title";
+
+/* Class = "UIButton"; configuration.title = "Manager"; ObjectID = "vB1-oA-k15"; */
+"vB1-oA-k15.configuration.title" = "Manager";
+
+/* Class = "UIButton"; normalTitle = "Button"; ObjectID = "vB1-oA-k15"; */
+"vB1-oA-k15.normalTitle" = "Button";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "vIU-u7-nAf"; */
+"vIU-u7-nAf.text" = "Label";
+
+/* Class = "UILabel"; text = "Salary"; ObjectID = "yBj-mU-a7g"; */
+"yBj-mU-a7g.text" = "Salary";
